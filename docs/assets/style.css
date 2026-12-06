@@ -242,6 +242,18 @@ a:focus-visible {
   text-transform: uppercase;
 }
 
+.agent-thumb {
+  display: block;
+  width: 4.2rem;
+  height: 4.2rem;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  margin-bottom: 1.1rem;
+}
+
+.card .link-arrow { display: inline-block; margin-top: 1rem; }
+
 /* ---------- Les étapes ---------- */
 
 .steps {
@@ -352,6 +364,114 @@ a:focus-visible {
   margin-top: 2.6rem;
 }
 
+/* ---------- La page d'un agent ---------- */
+
+.agent-page {
+  padding-block: 3.4rem 4.8rem;
+  max-width: 54rem;
+}
+
+.agent-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
+  gap: 2.6rem;
+  align-items: center;
+}
+
+.agent-hero h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.3rem, 5vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 0.7rem;
+}
+
+.agent-tagline {
+  font-family: var(--font-serif);
+  color: var(--accent);
+  font-size: 1.3rem;
+  margin: 0 0 1.3rem;
+}
+
+.agent-lede {
+  color: var(--muted);
+  margin: 0;
+  max-width: 32rem;
+}
+
+.agent-hero-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+.agent-page h2 {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin: 2.8rem 0 1rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.agent-page h3 {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 2rem 0 0.6rem;
+}
+
+.agent-page h2 + h3 { margin-top: 0; }
+
+.agent-page p { color: var(--muted); margin: 0 0 1.1rem; }
+
+.agent-page h2 + p,
+.agent-page h3 + p { margin-top: 0; }
+
+.agent-page ul,
+.agent-page ol { color: var(--muted); padding-left: 1.4rem; margin: 0 0 1.2rem; }
+.agent-page li { margin-bottom: 0.55rem; }
+.agent-page li::marker { color: var(--accent); font-weight: 700; }
+
+.agent-page strong { color: var(--ink); }
+
+.agent-page em { color: var(--ink); }
+
+.agent-profile-photo {
+  float: right;
+  width: 9.5rem;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 0.35rem 0 1.2rem 1.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+}
+
+.agent-cover-figure {
+  margin: 2.6rem 0 0;
+}
+
+.agent-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+}
+
+.agent-page .cards { margin-top: 1.4rem; }
+
+.agent-page .backlink-row {
+  margin: 2.6rem 0 0;
+}
+
 /* ---------- Le pied ---------- */
 
 .site-footer {
@@ -413,4 +533,7 @@ a:focus-visible {
   .steps li { grid-template-columns: 2.6rem 1fr; gap: 0.9rem; }
   .step-num { width: 2.6rem; height: 2.6rem; font-size: 1.15rem; }
   .notice-cta { align-items: flex-start; }
+  .agent-hero { grid-template-columns: 1fr; gap: 1.7rem; }
+  .agent-hero-photo { max-width: 17rem; margin-inline: auto; }
+  .agent-profile-photo { width: 6.5rem; margin-left: 1.2rem; }
 }
